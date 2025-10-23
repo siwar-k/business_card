@@ -1,0 +1,43 @@
+body {
+    margin: 20px;
+font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+   animation: bgColor 6s infinite alternate;
+}
+@keyframes bgColor {
+  from { background-color: #64A0A8; }
+  to { background-color: #14383C; }
+}
+
+.avatar {
+    width: 120px;
+    border: 4px solid #183A37;
+    border-radius:15px;
+    box-shadow: 5px 5px 10px gray;
+
+
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #64A0A8;
+    color: #04151F;
+    border-bottom: 6px ridge #183A37;
+   
+    
+        
+    
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+
